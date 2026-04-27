@@ -1,0 +1,3 @@
+Hello, this is Task 5
+Learning File Handling in Python
+Appending new line
